@@ -1,0 +1,12 @@
+# Web/Docs
+.DS_Store
+node_modules/
+*.log
+
+# Godot (if downloadable project is added)
+.import/
+.export/
+*.tmp
+
+# General
+Thumbs.db
